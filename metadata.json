@@ -1,0 +1,6 @@
+{
+  "name": "Secure Image Sharing App",
+  "description": "A fully functional secure image sharing application that lets users upload images, set granular privacy controls (including passwords and expiration timers), and share self-destructing links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
